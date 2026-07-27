@@ -1,0 +1,2 @@
+bubbleSort(arr);
+        selectionSort(arr);
